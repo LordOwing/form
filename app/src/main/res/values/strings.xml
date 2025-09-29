@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">form</string>
+    <string name="nazwa_aplikacji">MyApp</string>
+    <string name="tytul_logowania">Logowanie</string>
+    <string name="podpowiedz_email">Email</string>
+    <string name="podpowiedz_haslo">Hasło</string>
+    <string name="przycisk_zaloguj">Zaloguj się</string>
+</resources>

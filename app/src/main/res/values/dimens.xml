@@ -1,0 +1,13 @@
+
+<resources>
+>
+    <dimen name="domyslny_padding">20dp</dimen>
+    <dimen name="duzy_margines_dol">30dp</dimen>
+    <dimen name="sredni_margines_dol">24dp</dimen>
+    <dimen name="maly_margines_dol">16dp</dimen>
+
+
+    <dimen name="rozmiar_tytul">24sp</dimen>
+    <dimen name="rozmiar_przycisk">18sp</dimen>
+    <dimen name="rozmiar_normalny">16sp</dimen>
+</resources>
